@@ -1,0 +1,52 @@
+			body {
+				background-color: #ffeca3ff
+			}
+			h1 {
+				padding: 1px;
+				font-family: Arial;
+				font-size: 72px;
+				color: #ffeca3;
+				background-color: #7e6191ff;
+			}
+
+			h2 {
+				padding: 1px;
+				font-family: Arial;
+				font-size: 24px;
+				color: #7e6191;
+			}
+		
+			h3 {
+				padding: 1px;
+				font-family: Arial;
+				font-size: 14px;
+				color: #fda170;
+			}
+
+			p {
+				padding: 1px;
+				font-family: Arial;
+				font-size: 12px;
+				color: #3d6f71;
+			}
+			
+			.graphic {
+				position: absolute;
+				top: 0;
+				right: 0;
+				z-index: 1000;
+			}
+			
+			.navbar {
+				background-color: #c46a83ff;
+				top: 0;
+				z-index: 10:
+			}
+			
+
+				
+				
+					
+				
+				
+				
