@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<title>Questionable Food</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<div class="header">
+			<h1>Chaos Machine</h1>
+		</div>
+
+		<div class="navbar">
+			<a href="index.html">Home</a>
+			<a href="QuestionableFood.html">Questionable Food</a>
+			<a href="CharacterFlaw.html">Character Flaw</a>
+			<a href="SubmitOwnIdea.html">Submit Ideas</a>
+		</div>
+		
+		
+			<section class="chaos-form-section">
+			<h2>Submit Your Own Chaos Idea</h2>
+			<p>Have a somethig you want to see? Ask for it here.</p>
+
+			<form id="chaosForm">
+
+				<label for="category">Category:</label>
+				<select id="category" name="category" required>
+					<option value="">-- Pick a category --</option>
+					<option value="Questionable Food">Questionable Food</option>
+					<option value="Character Flaw">Character Flaw</option>
+				</select>
+
+				<label for="chaosIdea">Your Idea:</label>
+				<textarea id="chaosIdea" name="chaosIdea" rows="3" placeholder="e.g., Pickles dipped in vanilla ice cream" required></textarea>
+
+				<button type="submit">Submit to Chaos</button>
+			</form>
+
+		<div id="formOutput" aria-live="polite"></div>
+</section>
+
+		<div class="graphic">
+			<img src="Chaos%20Graphic.png" alt="background image">
+		</div>
+	</body>
+</html>
